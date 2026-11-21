@@ -1,16 +1,16 @@
 [component]
-name = "SigmaOS-fuse2"
+name = "SigmaOS-fuse"
 tier = 2
 stability = "beta"
-language = "rust"
-description = "Userspace virtual filesystem namespace and mount table"
+language = "shell"
+description = "SigmaOS integration for FUSE userspace filesystem: package management, config deployment, and CLI helpers."
 upstream = []
 
 [contract]
-provides = ["vfs", "mount-table"]
+provides = ["app-manager:fuse"]
 depends_on = []
 
 [maturity]
 status = "Implemented"
-test_evidence = "cargo test --offline unit tests pass"
-next_milestone = "Kernel FUSE protocol bridge and permission enforcement"
+test_evidence = "test.sh: syntax + metadata + isolated-HOME lifecycle checks"
+next_mestone = "Per-app config polish"
