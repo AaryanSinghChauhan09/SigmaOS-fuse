@@ -1,6 +1,6 @@
 ---
 name: sigmaos-fuse-maintenance
-description: Maintain SigmaOS-fuse (system): SigmaOS integration for FUSE userspace filesystem: package management, config deployment, and CLI helpers.
+description: "Maintain SigmaOS-fuse (system): SigmaOS integration for FUSE userspace filesystem: package management, config deployment, and CLI helpers."
 ---
 
 # SigmaOS-fuse Maintenance & Parity Skill
