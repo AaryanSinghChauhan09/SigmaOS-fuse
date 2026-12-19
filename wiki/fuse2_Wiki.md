@@ -1,50 +1,32 @@
-# SigmaOS-SigmaOS-fuse2 Component Wiki
+# SigmaOS-fuse Component Wiki
 
-## Overview
-SigmaOS-SigmaOS-fuse2 provides Userspace virtual filesystem namespace and mount table for the SigmaOS operating system. It demonstrates the subsystem and integration within the SigmaOS ecosystem, following the principles of clear abstraction and deterministic initialization.
+SigmaOS integration for FUSE userspace filesystem: package management, config deployment, and CLI helpers
 
-## Principles
-- Single Responsibility
-- SigmaOS-fuse2 Abstraction
-- Fail-Fast on SigmaOS-fuse2 Initialization Errors
-- Deterministic SigmaOS-fuse2 Setup
-- Clear Abstraction Over SigmaOS-fuse2 APIs
-- Composition over Inheritance for SigmaOS-fuse2 extensions
+## Component contract
 
-## Architecture
-SigmaOS-SigmaOS-fuse2 follows a SigmaOS-fuse2 pattern:
-- **SigmaOS-fuse2 Core**: Provides SigmaOS-fuse2 support, SigmaOS-fuse2 management, and SigmaOS-fuse2 tracking
-- **Management**: Supports SigmaOS-fuse2 management, SigmaOS-fuse2 configuration, and SigmaOS-fuse2 lifecycle
-- **Tracking**: Supports SigmaOS-fuse2 status, SigmaOS-fuse2 tracking, and SigmaOS-fuse2 lifecycle
-- **Error Handling**: Fail-fast on invalid SigmaOS-fuse2 configurations or unsupported SigmaOS-fuse2 types
+- **Provides:** app-manager:fuse
+- **Maturity:** Implemented
+- **Language:** shell
 
-## API
-The component provides the following public APIs:
--  - Manage a SigmaOS-fuse2 by given configuration
--  - Register a SigmaOS-fuse2 by given name
--  - Get SigmaOS-fuse2 status and SigmaOS-fuse2 availability
--  - Track SigmaOS-fuse2 management and SigmaOS-fuse2 tracking
-- Error types for SigmaOS-fuse2 failure scenarios or unsupported SigmaOS-fuse2 types
+## Engineering principles
 
-## Test Structure (Arrange-Act-ASSERT)
-All tests follow the AAA pattern:
-1. **Arrange**: Set up test environment with specific SigmaOS-fuse2 configuration
-2. **Act**: Execute the code under test (SigmaOS-fuse2 init, SigmaOS-fuse2 management)
-3. **Assert**: Verify the expected SigmaOS-fuse2 results
+SigmaOS components follow fleet-wide rules: single responsibility,
+fail-fast errors, secure defaults, SOLID/GRASP, DRY/KISS/YAGNI,
+AAA + FIRST testing, SigmaOS identity only, GPL-3.0-or-later, and
+`#![forbid(unsafe_code)]` outside kernel/driver modules.
 
-Example:
+## Development & verification
 
+- Run the build/test/lint gates documented in `AGENTS.md` and `README.md`
+  before committing (e.g. `cargo build`, `cargo test`,
+  `cargo clippy -- -D warnings`, `cargo fmt --check` for Rust crates).
+- Agents must read `.agents/skills/sigmaos-fuse-maintenance/SKILL.md` before changing code, tests, manifests, or docs.
 
-## Development
-- Follows Rust best practices with 
-- SigmaOS-fuse2 initialization is best-effort; gracefully degrades on unsupported configurations
-- Comprehensive error types for all SigmaOS-fuse2 failure scenarios
-- Unit tests provided for SigmaOS-fuse2 management and configuration
-- Integration tests for full SigmaOS-fuse2 system with actual SigmaOS-fuse2 integration
+## See Also
 
-## TODO
-- Add support for additional SigmaOS-fuse2 types
-- Expand SigmaOS-fuse2 capabilities (SigmaOS-fuse2 features, SigmaOS-fuse2 configurations, SigmaOS-fuse2 tracking)
-- Add lifecycle features (SigmaOS-fuse2 tracking, SigmaOS-fuse2 lifecycle, SigmaOS-fuse2 propagation)
-- Create integration tests with actual SigmaOS-fuse2 systems and SigmaOS-fuse2 integration
-- Implement SigmaOS-fuse2 persistence and SigmaOS-fuse2 state management
+- [Home](Home.md)
+- [SigmaOS connector](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet registry and hub
+
+---
+
+*This page summarizes registry metadata; implementation status is established from the component repository's source, CI, and release evidence.*
