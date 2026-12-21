@@ -3,7 +3,7 @@ name = "sigmaos-fuse"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS component: SigmaOS-fuse"
+description = "SigmaOS integration for FUSE userspace filesystem: package management, config deployment, and CLI helpers."
 [[bin]]
 name = "sigmaos-fuse"
 path = "src/main.rs"
