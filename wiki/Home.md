@@ -1,40 +1,20 @@
-# SigmaOS-fuse Component Wiki
+# SigmaOS-fuse
+
+SigmaOS integration for FUSE userspace filesystem: package management, config deployment, and CLI helpers.
 
 ## Overview
-SigmaOS-fuse provides component for the SigmaOS operating system. It demonstrates the subsystem and integration within the SigmaOS ecosystem, following the principles of clear abstraction and deterministic initialization.
 
-## Principles
-- **Single Responsibility**: Each component has a single well-defined purpose
-- **SigmaOS-fuse Abstraction**: Clear abstraction over the component's APIs and functionality
-- **Fail-Fast on SigmaOS-fuse Initialization Errors**: Fail-fast principle for initialization errors
-- **Deterministic SigmaOS-fuse Setup**: Deterministic initialization and configuration
-- **Clear Abstraction Over SigmaOS-fuse APIs**: Well-defined, clear APIs
-- **Composition over Inheritance for SigmaOS-fuse extensions**: Use composition patterns for extensions
+`SigmaOS-fuse` is a SigmaOS component repository. It follows the fleet-wide
+engineering principles: single responsibility, fail-fast errors, secure
+defaults, and SigmaOS identity only.
 
-## Architecture
-SigmaOS-fuse follows a SigmaOS-fuse pattern:
-- **SigmaOS-fuse Core**: Provides SigmaOS-fuse support, SigmaOS-fuse management, and SigmaOS-fuse tracking
-- **Management**: Supports SigmaOS-fuse management, SigmaOS-fuse configuration, and SigmaOS-fuse lifecycle
-- **Tracking**: Supports SigmaOS-fuse status, SigmaOS-fuse tracking, and SigmaOS-fuse lifecycle
-- **Error Handling**: Fail-fast on invalid SigmaOS-fuse configurations or unsupported SigmaOS-fuse types
+## Component Contract
 
-## API
-The component provides the following public APIs:
-- Manage a SigmaOS-fuse by given configuration
-- Register a SigmaOS-fuse by given name
-- Get SigmaOS-fuse status and SigmaOS-fuse availability
-- Track SigmaOS-fuse management and SigmaOS-fuse tracking
-- Error types for SigmaOS-fuse failure scenarios or unsupported SigmaOS-fuse types
+See `COMPONENT.toml` for the machine-readable contract (`provides`,
+`depends_on`, maturity). See `AGENTS.md` for agent/contributor rules.
+See `STATUS.md` for current state and next steps.
 
-## Test Structure (Arrange-Act-ASSERT)
-All tests follow the AAA pattern:
-1. **Arrange**: Set up test environment with specific SigmaOS-fuse configuration
-2. **Act**: Execute the code under test (SigmaOS-fuse init, SigmaOS-fuse management)
-3. **Assert**: Verify the expected SigmaOS-fuse results
+## See Also
 
-## Development
-- Follows best practices with clear abstraction boundaries
-- SigmaOS-fuse initialization is best-effort; gracefully degrades on unsupported configurations
-- Comprehensive error types for all SigmaOS-fuse failure scenarios
-- Unit tests provided for SigmaOS-fuse management and configuration
-- Integration tests for full SigmaOS-fuse system with actual SigmaOS-fuse integration
+- [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet connector and registry
+- [SigmaOS-meta](https://github.com/AaryanSinghChauhan09/SigmaOS-meta) — fleet tooling and registry source
