@@ -4,7 +4,7 @@ SigmaOS integration for FUSE userspace filesystem: package management, config de
 
 ## Overview
 
-`SigmaOS-fuse` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-fuse` — SigmaOS integration for FUSE userspace filesystem: package management, config deployment, and CLI helpers. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, and SigmaOS identity only.
 
