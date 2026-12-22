@@ -4,7 +4,7 @@ SigmaOS integration for FUSE userspace filesystem: package management, config de
 
 ## Component contract
 
-- **Provides:** app-manager:fuse
+- **Provides:** `app-manager:fuse`
 - **Maturity:** Implemented
 - **Language:** shell
 
