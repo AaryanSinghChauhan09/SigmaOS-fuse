@@ -3,7 +3,7 @@ name = "SigmaOS-fuse"
 tier = 2
 stability = "beta"
 language = "shell"
-description = "SigmaOS integration for FUSE userspace filesystem: package management, config deployment, and CLI helpers."
+description = "Integration for FUSE userspace filesystem: package management, config deployment, and CLI helpers."
 license = "GPL-3.0-or-later"
 upstream = []
 

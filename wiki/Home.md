@@ -1,10 +1,10 @@
 # SigmaOS-fuse
 
-SigmaOS integration for FUSE userspace filesystem: package management, config deployment, and CLI helpers.
+Integration for FUSE userspace filesystem: package management, config deployment, and CLI helpers.
 
 ## Overview
 
-`SigmaOS-fuse` — SigmaOS integration for FUSE userspace filesystem: package management, config deployment, and CLI helpers. It follows the fleet-wide
+`SigmaOS-fuse` — Integration for FUSE userspace filesystem: package management, config deployment, and CLI helpers. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, and SigmaOS identity only.
 

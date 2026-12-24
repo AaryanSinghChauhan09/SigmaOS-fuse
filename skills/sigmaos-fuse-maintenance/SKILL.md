@@ -13,7 +13,7 @@ Use this skill whenever modifying `SigmaOS-fuse` code, tests, manifests, or docu
 |-------|-------|
 | **Name** | `SigmaOS-fuse` |
 | **Kebab** | `fuse` |
-| **Description** | SigmaOS integration for FUSE userspace filesystem: package management, config deployment, and CLI helpers. |
+| **Description** | Integration for FUSE userspace filesystem: package management, config deployment, and CLI helpers. |
 | **Version** | 0.1.0 |
 | **Kind** | component |
 | **Category** | Utilities |
