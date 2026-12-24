@@ -1,6 +1,6 @@
 ---
 name: sigmaos-debian-mint-parity
-description: Debian trixie and Linux Mint parity rules for SigmaOS-fuse (system, Rust).
+description: Debian trixie and Linux Mint parity rules for SigmaOS-fuse (system, Shell).
 ---
 
 # SigmaOS-fuse — Debian & Linux Mint Parity Skill
